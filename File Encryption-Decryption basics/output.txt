@@ -1,0 +1,41 @@
+--------------------------------
+ENCRYPTION
+Input Data = 01001000
+Key        = 00101101
+Output     = 01100101
+Done       = 1
+
+--------------------------------
+DECRYPTION
+Encrypted Data = 01100101
+Key            = 00101101
+Decrypted Data = 01001000
+Done           = 1
+
+--------------------------------
+ENCRYPTION
+Input Data = 01000001
+Key        = 00001111
+Output     = 01001110
+Done       = 1
+
+--------------------------------
+DECRYPTION
+Encrypted Data = 01001110
+Key            = 00001111
+Decrypted Data = 01000001
+Done           = 1
+
+--------------------------------
+ENCRYPTION
+Input Data = 01001110
+Key        = 10101010
+Output     = 11100100
+Done       = 1
+
+--------------------------------
+DECRYPTION
+Encrypted Data = 11100100
+Key            = 10101010
+Decrypted Data = 01001110
+Done           = 1
